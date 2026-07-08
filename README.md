@@ -9,7 +9,7 @@ I'm drawn to work where data leads to better outcomes — across life sciences, 
 
 ## Featured Projects
 
-### Life Sciences
+### Life Sciences & Health
 | Project | Description |
 |---|---|
 | [drug-repurposing-pipeline](https://github.com/dyarparvar/drug-repurposing-pipeline) | Computational pipeline for identifying drug repurposing candidates |
