@@ -12,8 +12,8 @@ I'm drawn to work where data leads to better outcomes — across life sciences, 
 ### Life Sciences & Health
 | Project | Description |
 |---|---|
-| [drug-repurposing-pipeline](https://github.com/dyarparvar/drug-repurposing-pipeline) | Computational pipeline for identifying drug repurposing candidates |
 | [Accelerating Clinical Codelist Generation for NICE using AI](https://github.com/dyarparvar/Accelerating-Clinical-Codelist-Generation-for-NICE-using-AI) | Using AI to speed up clinical codelist generation for NICE |
+| [drug-repurposing-pipeline](https://github.com/dyarparvar/drug-repurposing-pipeline) | Computational pipeline for identifying drug repurposing candidates |
 
 ### Machine Learning & NLP
 | Project | Description |
